@@ -59,6 +59,19 @@ Alongside his academic work, Luca is currently co-founding a startup focused on 
 <br>
 
 
+### Vanessa Schill - Research Assistant
+<img src="./../pictures/team/vanessa_schill.jpg" align="left" height="250" style="margin-right: 20px">
+<!-- <br> -->
+
+Vanessa began her studies in the Bachelor’s program in Business Artificial Intelligence at the University of applied science in Olten in 2025. Driven by her fascination with AI, she is particularly interested in reinforcement learning, robotics, and the intersection of AI and business. She is especially intrigued by how intelligent systems can learn through interaction and simulation, and how AI can be used to automate tasks and solve real-world problems. Her long-term goal is to specialize in reinforcement learning and explore its applications in intelligent and autonomous systems.
+
+Vanessa joined the team through her studies, having attended several courses taught by Manuel. Motivated by her interest in reinforcement learning, she reached out to explore the opportunity to contribute to the team and further develop her knowledge and technical skills. She currently supports the team’s research activities and contributes to ongoing projects.
+
+Beyond her work at the university, Vanessa is particularly enthusiastic about the potential of AI and robotics in everyday life. She is fascinated by the prospect of humanoid robots becoming part of our daily lives, helping people with everyday tasks, providing assistance, and even offering companionship. She is optimistic about the future possibilities of AI and believes that intelligent systems and robots have the potential to meaningfully improve the way we live. In her free time, Vanessa enjoys running, reading a good book, or watching a movie. She is particularly drawn to science fiction, especially stories exploring futuristic worlds, robotics, and space, as well as fantasy movies. 
+
+[LinkedIn](https://www.linkedin.com/in/vanessa-schill-b394b0273/)
+<br>
+
 <!--The code below is only used as spacer-->
 <html>
   <p style="color:white;">ONLY_HERE_AS_SPACER</p>
